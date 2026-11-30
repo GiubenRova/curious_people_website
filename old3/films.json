@@ -1,0 +1,153 @@
+[
+  {
+    "id": "saddled",
+    "title": "Saddled",
+    "year": 2026,
+    "duration": "15 min",
+    "genre": "rom-com",
+    "type": "short film",
+    "country": "United Kingdom",
+    "language": "English",
+    "status": "released",
+    "featured": true,
+    "hero": "assets/images/saddled-01.png",
+    "poster": "assets/images/saddled-poster.png",
+    "logline": "When a confident man pretends to be awkward to impress a woman tired of dating jerks,\n            their disastrous first date unexpectedly strips away both of their performances,\n            revealing two lonely people searching for something real.",
+    "synopsis": "Looking for something casual on SADL, a dating app like many others, a confident man matches with a woman who says she is tired of arrogant men and wants someone awkward instead. Desperate enough to get her attention, he decides to play the part.\n\nBut on their first date, his performance quickly becomes unbearable. He overplays every hesitation, silence and nervous gesture, while occasional flashes of his real confidence make her increasingly suspicious.\n\nThe woman, after a particularly heated moment, is ready to leave, but he apologises and they both admit that neither of them was really looking for what they claimed to want. She did not want an awkward man, only someone kind; he was simply trying to become whatever might make someone choose him.\n\nWhat began as an absurd dating-app encounter turns into an intimate conversation about loneliness, self-presentation and the exhaustion of performing for strangers. For the first time that evening, they stop trying to impress each other—and something real begins.",
+    "trailer": "",
+    "video": "",
+    "stills": [
+      "assets/images/saddled-01.png",
+      "assets/images/saddled-02.png",
+      "assets/images/saddled-03.png",
+      "assets/images/saddled-04.png",
+      "assets/images/saddled-05.png"
+    ],
+    "sections": [
+      {
+        "title": "credits",
+        "credits": [
+          {
+            "role": "directed by",
+            "name": "Ruben Giovannoni"
+          },
+          {
+            "role": "produced by",
+            "name": "Ruben Giovannoni (Curious People UK), Johannes Riedl (BrightVox Studios)"
+          }
+        ],
+        "text": []
+      },
+      {
+        "title": "Cast, in order of appearance",
+        "credits": [
+          {
+            "role": "Harry",
+            "name": "Stanley Blundell"
+          },
+          {
+            "role": "Voice of Bob Mate",
+            "name": "Ryan Gaffney"
+          },
+          {
+            "role": "Allie",
+            "name": "Alexia Dubreu"
+          },
+          {
+            "role": "Waiter",
+            "name": "Ruben Giovannoni"
+          }
+        ],
+        "text": []
+      },
+      {
+        "title": "Original Script",
+        "credits": [
+          {
+            "role": "written by",
+            "name": "Ruben Giovannoni, Stanley Blundell, Alexia Dubreu"
+          }
+        ],
+        "text": []
+      },
+      {
+        "title": "Crew",
+        "credits": [
+          {
+            "role": "Cinematography",
+            "name": "Ryan Gaffney"
+          },
+          {
+            "role": "Editor and sound mix",
+            "name": "Ruben Giovannoni"
+          },
+          {
+            "role": "Post production supervisor",
+            "name": "Johannes Riedl"
+          },
+          {
+            "role": "Colour grading",
+            "name": "Clan Yujo"
+          },
+          {
+            "role": "Foley",
+            "name": "Jesse Cupido"
+          },
+          {
+            "role": "Sound design",
+            "name": "Jesse Cupido"
+          },
+          {
+            "role": "Re-recording mixer",
+            "name": "Johannes Riedl"
+          }
+        ],
+        "text": []
+      },
+      {
+        "title": "Music",
+        "credits": [
+          {
+            "role": "\"Awkward Waltz\", written and performed by",
+            "name": "Ruben Giovannoni"
+          }
+        ],
+        "text": []
+      },
+      {
+        "title": "Special thanks",
+        "credits": [
+          {
+            "role": "",
+            "name": "Ryan Gaffney, Szymon Wyrzykowski, Alexia Dubreu, Stanley Blundell, Johannes Riedl"
+          }
+        ],
+        "text": []
+      },
+      {
+        "title": "production",
+        "credits": [],
+        "text": [
+          "filmed in London",
+          "production year: 2026"
+        ]
+      },
+      {
+        "title": "technical",
+        "credits": [],
+        "text": [
+          "aspect ratio: 16:9",
+          "colour",
+          "sound: stereo / 5.1"
+        ]
+      },
+      {
+        "title": "festivals & awards",
+        "credits": [],
+        "text": [
+          "n/d"
+        ]
+      }
+    ]
+  }
+]

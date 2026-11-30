@@ -1,72 +1,19 @@
-<!doctype html>
-
-<html lang="it" data-page="index">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Curious People - Short Films</title>
-
-  <link rel="icon" href="assets/Icons/favicon.svg" type="image/svg+xml">
-
-  <link rel="stylesheet" href="style.css">
-
-</head>
-
-<body>
-
-  <header>
-    <button class="menu-button" id="openMenu">MENU</button>
-
-<a
-  href="index.html"
-  aria-label="home"
-  class="home-link"
->
-  <img
-    src="assets/Icons/peterwood.png"
-    alt="home"
-  >
-</a>
-
-  </header>
-
-  <main>
-    <img
-      class="logo"
-      src="assets/logo.png"
-      alt="Logo Curious People"
-    >
-  </main>
-
-  <div class="bottom-left">SHORT FILM PRODUCTIONS IN LONDON</div>
-
-  <aside class="menu-panel" id="menuPanel" aria-hidden="true">
-    <button class="close" id="closeMenu">CLOSE</button>
-
-<nav>
-      <a href="index.html">home</a>
-      <a href="films.html">film(s)</a>
-      <a href="about.html">about</a>
-      <a href="news.html">news</a>
-      <a href="contact.html">contact</a>
-  <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'E5M728J3EX');kofiwidget2.draw();</script> 
-</nav>
-
-  </aside>
-
-  <script>
-    const panel = document.getElementById('menuPanel');
-
-    document.getElementById('openMenu').addEventListener('click', () => {
-      panel.classList.add('open');
-      panel.setAttribute('aria-hidden', 'false');
-    });
-
-    document.getElementById('closeMenu').addEventListener('click', () => {
-      panel.classList.remove('open');
-      panel.setAttribute('aria-hidden', 'true');
-    });
-  </script>
-
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Curious People UK | Independent film production</title><meta name="description" content="Independent film production company based in London, focused on short films and documentaries."><link rel="icon" href="assets/Icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+<link rel="canonical" href="https://curiouspeople.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Curious People UK">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Curious People UK | Independent film production">
+<meta property="og:description" content="Independent film production company based in London, focused on short films and documentaries.">
+<meta property="og:url" content="https://curiouspeople.uk/">
+<meta property="og:image" content="https://curiouspeople.uk/assets/images/social-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Curious People original handwritten logo and seated figure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curious People UK | Independent film production">
+<meta name="twitter:description" content="Independent film production company based in London, focused on short films and documentaries.">
+<meta name="twitter:image" content="https://curiouspeople.uk/assets/images/social-preview.jpg">
+<meta name="twitter:image:alt" content="Curious People original handwritten logo and seated figure">
+</head><body data-page="index"><header><a href="index.html" aria-label="Curious People UK home"><img src="assets/logo.png" alt="Curious People"></a><nav aria-label="Main navigation"><a href="films.html">Films</a><a href="about.html">About</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav></header><main><section class="screen" id="screen" aria-label="Featured films" hidden><img id="hero" alt=""><div class="content"><div><div class="eyebrow" id="feature-label">Featured film</div><h1 id="hero-title"></h1><div id="hero-meta"></div></div><a class="film-link" id="hero-link" href="films.html">Explore the film ↗</a></div><div class="controls" id="controls"></div></section><section class="library"><div class="sectionhead"><h2>Our films.</h2><a href="films.html">View all films ↗</a></div><div class="grid" id="film-grid"></div><p id="film-message" role="status"></p></section><section class="intro"><h2>Independent film production.<br>Based in London.</h2><a href="about.html">About Curious People ↗</a></section></main><footer><a href="index.html"><img src="assets/Icons/peterwood.png" alt="Curious People home"></a><span>Independent film production · London, UK</span><div class="footer-links"><a href="https://ko-fi.com/E5M728J3EX">Support us on Ko-fi</a><a href="https://www.instagram.com/curiouspeopleuk/">Instagram</a></div></footer><dialog id="film-dialog" aria-label="Film details"><div class="dialog-top"><a id="direct-film" href="films.html">Open film page ↗</a><button class="close-dialog" type="button">Close ×</button></div><div id="dialog-content"></div></dialog></body></html>

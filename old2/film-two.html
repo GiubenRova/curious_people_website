@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="it" data-page="film-two">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Untitled Short Film #2 (2027) - Curious People</title>
+
+  <link rel="icon" href="assets/Icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <button class="menu-button" id="openMenu">
+      MENU
+    </button>
+
+    <a
+      href="index.html"
+      aria-label="home"
+      class="home-link"
+    >
+      <img
+        src="assets/Icons/peterwood.png"
+        alt="home"
+      >
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <div class="film-info">
+
+      <h1 class="film-title">
+        Untitled Short Film #2
+      </h1>
+
+      <div class="film-year">
+        2027
+      </div>
+
+
+      <div class="film-details">
+
+        <section>
+
+          <p>
+            short film
+          </p>
+
+          <p>
+            runtime: XX min
+          </p>
+
+          <p>
+            genre: XXXXX
+          </p>
+
+          <p>
+            country: United Kingdom
+          </p>
+
+          <p>
+            language: English
+          </p>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            logline
+          </h2>
+
+          <p class="description">
+            TBD
+          </p>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            synopsis
+          </h2>
+
+          <p class="description">
+            TBD
+          </p>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            credits
+          </h2>
+
+          <div class="credit">
+            <div class="credit-role">director</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">writer</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">producer</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">executive producer</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">cinematography</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">editor</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">production design</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">sound</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">music</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            cast
+          </h2>
+
+          <div class="credit">
+            <div class="credit-role">character name</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+          <div class="credit">
+            <div class="credit-role">character name</div>
+            <div class="credit-name">TBD</div>
+          </div>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            production
+          </h2>
+
+          <p>
+            produced by Curious People
+          </p>
+
+          <p>
+            filmed in TBD
+          </p>
+
+          <p>
+            production year: 2027
+          </p>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            technical
+          </h2>
+
+          <p>
+            aspect ratio: XX:XX
+          </p>
+
+          <p>
+            colour / black & white
+          </p>
+
+          <p>
+            sound: stereo / 5.1
+          </p>
+
+        </section>
+
+
+        <section>
+
+          <h2>
+            festivals & awards
+          </h2>
+
+          <p>
+            TBD
+          </p>
+
+        </section>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <div class="bottom-left">
+    SHORT FILM PRODUCTIONS IN LONDON
+  </div>
+
+
+  <aside
+    class="menu-panel"
+    id="menuPanel"
+    aria-hidden="true"
+  >
+
+    <button class="close" id="closeMenu">
+      CLOSE
+    </button>
+
+    <nav>
+      <a href="index.html">home</a>
+      <a href="films.html">film(s)</a>
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="contact.html">contact</a>
+      <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'E5M728J3EX');kofiwidget2.draw();</script> 
+    </nav>
+
+  </aside>
+
+
+  <script>
+
+    const panel = document.getElementById('menuPanel');
+
+    document
+      .getElementById('openMenu')
+      .addEventListener('click', () => {
+
+        panel.classList.add('open');
+        panel.setAttribute('aria-hidden', 'false');
+
+      });
+
+    document
+      .getElementById('closeMenu')
+      .addEventListener('click', () => {
+
+        panel.classList.remove('open');
+        panel.setAttribute('aria-hidden', 'true');
+
+      });
+
+  </script>
+
+</body>
+</html>

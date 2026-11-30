@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="it" data-page="news">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>News - Curious People</title>
+
+  <link rel="icon" href="assets/Icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <button
+      class="menu-button"
+      id="openMenu"
+    >
+      MENU
+    </button>
+
+    <a
+      href="index.html"
+      aria-label="home"
+      class="home-link"
+    >
+      <img
+        src="assets/Icons/peterwood.png"
+        alt="home"
+      >
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <div class="news-box">
+
+      <h1 class="news-title">
+        News
+      </h1>
+
+
+      <div class="news-feed">
+
+        <article class="news-item">
+          <time class="news-date" datetime="2026-10-29">
+            29 october 2026
+          </time>
+
+          <h2 class="news-headline">
+            saddled — first public screening
+          </h2>
+
+          <p class="news-copy">
+            the first public screening of “saddled” will take place in london
+            in january 2027. exact date and location will be announced soon.
+          </p>
+        </article>
+
+        <article class="news-item">
+          <time class="news-date" datetime="2026-10-26">
+            26 October 2026
+          </time>
+
+          <h2 class="news-headline">
+            saddled — post-production finished
+          </h2>
+
+          <p class="news-copy">
+            Post-production for "Saddled" has finished.
+          </p>
+        </article>
+
+        <article class="news-item">
+          <time class="news-date" datetime="2026-09-01">
+            1 september 2026
+          </time>
+
+          <h2 class="news-headline">
+            saddled — post-production started
+          </h2>
+
+          <p class="news-copy">
+            Post-production for "Saddled" has started.
+          </p>
+        </article>
+
+        <article class="news-item">
+          <time class="news-date" datetime="2026-08-22">
+            22 august 2026
+          </time>
+
+          <h2 class="news-headline">
+            saddled — production
+          </h2>
+
+          <p class="news-copy">
+            Production for "Saddled" has wrapped. The short film will be in post-production very soon.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <div class="bottom-left">
+    SHORT FILM PRODUCTIONS IN LONDON
+  </div>
+
+
+  <aside
+    class="menu-panel"
+    id="menuPanel"
+    aria-hidden="true"
+  >
+
+    <button
+      class="close"
+      id="closeMenu"
+    >
+      CLOSE
+    </button>
+
+    <nav>
+      <a href="index.html">home</a>
+      <a href="films.html">film(s)</a>
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="contact.html">contact</a>
+      <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'E5M728J3EX');kofiwidget2.draw();</script> 
+    </nav>
+
+  </aside>
+
+
+  <script>
+
+    const panel = document.getElementById('menuPanel');
+
+    document
+      .getElementById('openMenu')
+      .addEventListener('click', () => {
+
+        panel.classList.add('open');
+        panel.setAttribute('aria-hidden', 'false');
+
+      });
+
+    document
+      .getElementById('closeMenu')
+      .addEventListener('click', () => {
+
+        panel.classList.remove('open');
+        panel.setAttribute('aria-hidden', 'true');
+
+      });
+
+  </script>
+
+</body>
+</html>

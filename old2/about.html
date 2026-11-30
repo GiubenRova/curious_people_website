@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it" data-page="about">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>About - Curious People</title>
+
+  <link rel="icon" href="assets/Icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <button
+      class="menu-button"
+      id="openMenu"
+    >
+      MENU
+    </button>
+
+    <a
+      href="index.html"
+      aria-label="home"
+      class="home-link"
+    >
+      <img
+        src="assets/Icons/peterwood.png"
+        alt="home"
+      >
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <div class="about-box">
+    <h1 class="about-title">about Curious People</h1>
+
+      <p>
+        Curious People was founded in London in 2026, after nearly a decade of incubation, as
+        an independent production company focused on short films and documentaries.
+      </p>
+      <p>
+        Its first production, Saddled, was released in 2026.
+      </p>
+      <h2 class="about-title">About the identity</h2>
+      <p>
+        The name Curious People comes from a very old postcard, possibly from the 1930s,
+        which Ruben photographed in a museum somewhere in the UK — although he can no longer remember where.
+      </p>
+      <p>
+        On the back, it carried a message: “There were some very curious people on the beach today…”
+      </p>
+      <p>
+        Beside it was a small wooden figurine, a toy man wearing a little hat. That figure went on to become the production company’s logo.
+      </p>
+      <p>
+        Curious People was chosen as the name because anyone who makes creative work should, first and foremost, be curious.
+        Trying new things also requires a strong sense of curiosity, openness and a willingness to explore.
+      </p>
+      <p>
+        The people who work on our projects tend to share one defining quality above all others: a vivid curiosity and an open mind.
+      </p>
+      <p>
+        The toy man, meanwhile, was chosen because play and enjoyment are, in many ways, at the heart of creativity. The fact that the postcard and the toy man
+        appeared next to each other in the original photograph took on an unexpected symbolism — one that naturally found its way into Curious People’s first visual identity.
+      </p>
+      <h2 class="about-title">About the founder</h2>
+      <p>
+        Ruben Giovannoni was born in 1992 and started making videos in 2012, mostly to make his friends laugh.
+        Somewhere along the way, he realised he actually quite liked editing.
+      </p>
+      <p>
+        He went on to make it his profession for almost a decade, while continuing to develop independent projects.
+        In 2017, he produced the documentary Bologna l’Autonoma and later contributed to the screenplay of another documentary, Ricostruzione Emilia-Romagna 2012–2022.
+      </p>
+    </div>
+
+  </main>
+
+
+  <div class="bottom-left">
+    SHORT FILM PRODUCTIONS IN LONDON
+  </div>
+
+
+  <aside
+    class="menu-panel"
+    id="menuPanel"
+    aria-hidden="true"
+  >
+
+    <button
+      class="close"
+      id="closeMenu"
+    >
+      CLOSE
+    </button>
+
+    <nav>
+      <a href="index.html">home</a>
+      <a href="films.html">film(s)</a>
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="contact.html">contact</a>
+      <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'E5M728J3EX');kofiwidget2.draw();</script> 
+    </nav>
+
+  </aside>
+
+
+  <script>
+
+    const panel = document.getElementById('menuPanel');
+
+    document
+      .getElementById('openMenu')
+      .addEventListener('click', () => {
+
+        panel.classList.add('open');
+        panel.setAttribute('aria-hidden', 'false');
+
+      });
+
+    document
+      .getElementById('closeMenu')
+      .addEventListener('click', () => {
+
+        panel.classList.remove('open');
+        panel.setAttribute('aria-hidden', 'true');
+
+      });
+
+  </script>
+
+</body>
+</html>
